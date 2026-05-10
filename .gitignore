@@ -1,0 +1,12 @@
+
+__pycache__/
+*.py[cod]
+
+
+venv/
+.env
+
+
+report-*.json
+report-*.html
+!demo_reports/
